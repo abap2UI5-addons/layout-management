@@ -10,6 +10,15 @@
 [![check-abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Flayout-management%2Fbadges%2Fcheck-abap2ui5.json)](https://github.com/abap2UI5-addons/layout-management/actions/workflows/ci.yaml)
 [![abap2UI5](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabap2UI5-addons%2Flayout-management%2Fbadges%2Fabap2ui5.json)](https://github.com/abap2UI5-addons/layout-management/actions/workflows/ci.yaml)
 
+> [!WARNING]
+> **Deprecated - superseded by [ui-toolkit](https://github.com/abap2UI5-addons/ui-toolkit).**
+> layout-management is no longer developed. ui-toolkit combines popups, layout-management
+> and range-filter in one addon, with names of its own: `z2ui5_cl_layo_*`, tables `z2ui5_t_11`/`z2ui5_t_12` here are
+> `z2ui5_cl_utk_layo_*`, tables `z2ui5_utk1`/`z2ui5_utk2` (package `src/02`) there. Both can stay installed side by side; switch an app when you
+> are ready - see
+> [Switching from layout-management, popups or range-filter](https://github.com/abap2UI5-addons/ui-toolkit#switching-from-layout-management-popups-or-range-filter).
+> Saved data is not migrated. New apps should use ui-toolkit.
+
 **Tables and forms in your abap2UI5 apps that users can lay out themselves - and save as variants.**
 You hand over an internal table or a structure; layout-management renders it
 as a table or a simple form with a settings button. There the user picks the
